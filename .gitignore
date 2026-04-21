@@ -1,0 +1,39 @@
+# Vendored dependencies (populated by setup.sh)
+vendor/*/
+!vendor/.gitkeep
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Environment and credentials
+.env
+.env.local
+.env.*.local
+credentials.json
+*-credentials.json
+token.json
+*_token.json
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code local state
+.claude/
